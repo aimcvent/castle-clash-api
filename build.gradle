@@ -8,6 +8,7 @@ version = '1.0-SNAPSHOT'
 repositories {
     mavenLocal()
     mavenCentral()
+    maven { url 'https://jitpack.io/' }
     maven {
         name = 'spigotmc-repo'
         url = 'https://hub.spigotmc.org/nexus/content/repositories/snapshots/'
@@ -19,8 +20,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly project(':kernel-api');
-    compileOnly project(':bukkit-api');
+    compileOnly 'com.github.aimcvent:bukkit-api:1.1.3'
     compileOnly 'com.google.code.gson:gson:2.10.1';
     compileOnly 'org.spigotmc:spigot-api:1.8.8-R0.1-SNAPSHOT';
 }
