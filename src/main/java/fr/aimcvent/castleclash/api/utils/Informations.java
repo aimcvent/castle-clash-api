@@ -22,4 +22,8 @@ public interface Informations {
     TopBoard obsidians();
 
     boolean deathMatch();
+
+    String date();
+
+    String hour();
 }

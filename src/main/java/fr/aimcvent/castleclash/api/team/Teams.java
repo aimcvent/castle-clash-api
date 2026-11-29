@@ -26,4 +26,6 @@ public interface Teams {
     boolean join(Team team, Player player);
 
     boolean leave(Player player);
+
+    void leaveExceptSpectator(Player player);
 }
