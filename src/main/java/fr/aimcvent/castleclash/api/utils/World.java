@@ -16,4 +16,6 @@ public interface World {
     Location parse(Map<String, Object> locationMap);
 
     Color color();
+
+    DistanceArrow distanceOf(Location from, Location to);
 }
