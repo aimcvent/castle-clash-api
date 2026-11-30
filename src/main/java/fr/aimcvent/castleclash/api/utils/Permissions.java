@@ -10,7 +10,7 @@ public enum Permissions implements Permission {
     COMMAND_START("command.start", true),
     COMMAND_MANAGE_TEAM("command.manage.team", true),
 
-    INVENTORY_MANAGE_ELO("inventory.manage.elo"),
+    MANAGE_ELO("manage.elo"),
     INVENTORY_TEAM_JOIN_SPECTATOR("inventory.team.join.spectator", true),
 
     UNKNOWN("unknown");
