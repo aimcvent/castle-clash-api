@@ -2,6 +2,7 @@ package fr.aimcvent.castleclash.api.team;
 
 import fr.aimcvent.castleclash.api.player.Player;
 import fr.aimcvent.castleclash.api.role.model.RoleModel;
+import fr.aimcvent.castleclash.api.utils.BukkitColor;
 import fr.aimcvent.castleclash.api.utils.Color;
 import fr.aimcvent.kernel.api.translation.Translation;
 import org.bukkit.Location;
@@ -37,7 +38,7 @@ public interface Team {
 
     Optional<RoleModel> role();
 
-    short wool();
+    BukkitColor bukkitColor();
 
     Color color();
 }
