@@ -7,13 +7,13 @@ import org.bukkit.entity.Player;
 public interface Inventories {
     void openTeamMenu(Player player, Translation translation);
 
-    void openSettingsMenu(Player player, Translation translation);
+    void openSettingsMenu(Player player, Translation translation, boolean interactive);
 
-    void openGameSettingsMenu(Player player, Translation translation);
+    void openGameSettingsMenu(Player player, Translation translation, boolean interactive);
 
-    void openTimeSettingsMenu(Player player, Translation translation);
+    void openTimeSettingsMenu(Player player, Translation translation, boolean interactive);
 
-    void openChestSettingsMenu(Player player, Translation translation);
+    void openChestSettingsMenu(Player player, Translation translation, boolean interactive);
 
     void openSerializedSettingsMenu(Player player, Translation translation);
 

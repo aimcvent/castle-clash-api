@@ -1,5 +1,6 @@
 package fr.aimcvent.castleclash.api.player;
 
+import fr.aimcvent.castleclash.api.player.host.Hosts;
 import fr.aimcvent.castleclash.api.role.Role;
 import fr.aimcvent.kernel.api.translation.Translation;
 import org.bukkit.GameMode;
@@ -32,9 +33,7 @@ public interface Players {
 
     void fullReset(org.bukkit.entity.Player player, Location location, GameMode gameMode);
 
-    void host(Player player);
-
-    Optional<Player> host();
+    Hosts hosts();
 
     void shuffle(org.bukkit.entity.Player player);
 }

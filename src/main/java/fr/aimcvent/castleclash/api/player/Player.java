@@ -38,7 +38,5 @@ public interface Player {
 
     SettingSerializers serializers();
 
-    boolean host();
-
     Assists assists();
 }
